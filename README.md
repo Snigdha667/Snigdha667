@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Snigdha</h1>
 <h3 align="center">A passionate programming enthusiast from India!!</h3>
 
-<!-- <p><img align="right" alt="gif" src="https://user-images.githubusercontent.com/90649383/158569642-24fd52c3-9ba5-46e5-aff5-b41872bd324f.gif" width="300" height="150" /></p> -->
+<p><img align="right" alt="gif" src="https://user-images.githubusercontent.com/90649383/158569642-24fd52c3-9ba5-46e5-aff5-b41872bd324f.gif" width="300" height="150" /></p>
 
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=snigdha667&label=Profile%20views&color=0e75b6&style=flat" alt="snigdha667" /> </p> -->
 
